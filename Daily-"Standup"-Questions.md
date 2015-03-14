@@ -25,3 +25,17 @@ _Complete the slick carousel. Began setting up the MEAN stack and working with A
 **What am I stuck on?**
 
 _The slick carousel is not as simple as I thought. Not really sure about how to implement 3rd party directives yet._
+
+###March 14, 2015:
+
+**What did I do yesterday:**
+
+_Worked on slick carousel some more, no dice. Calvin couldn’t get it working either. Added search to list view and search from home. This took many hours and lots of help, eventually got it going using a completely different method than originally attempted to use. Took up much more time than planned. Started MEAN stack._
+
+**What am I going to do today?**
+
+_Now that I have the server set up, I am going to work on incorporating my files into the ng-auth-demo files that Calvin provided so that my application will be in a full MEAN stack as well as have authentication available._ 
+	
+**What am I stuck on?**
+
+_I am going to have to figure out a new directive or something else for the portfolio images, but not necessarily stuck on that, it is just taking more time than expected since I now have wasted about 4 hours on the original slick directive._
