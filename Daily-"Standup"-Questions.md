@@ -39,3 +39,17 @@ _Now that I have the server set up, I am going to work on incorporating my files
 **What am I stuck on?**
 
 _I am going to have to figure out a new directive or something else for the portfolio images, but not necessarily stuck on that, it is just taking more time than expected since I now have wasted about 4 hours on the original slick directive._
+
+###March 15, 2015:
+
+**What did I do yesterday:**
+
+_Incorporated my files into ng-auth-demo for the MEAN stack and authentication use. Got files merged and worked as they were before. Worked on getting deployed to Heroku with no luck.  See third question for more info.  Started researching how to do my “star” rating._
+
+**What am I going to do today?**
+
+_Adding in my “star” or “paw” rating system and hopefully getting it to display and do the math for all views. Next, I’ll either work on a few of the smaller tasks (like sorting, 404 page, and a few others) or jump into the Google Maps API._
+
+**What am I stuck on?**
+
+_MEAN Stack. Worked on it yesterday and hit some snags. After talking to Ryan, he is going to help me get it set up properly on Monday._
