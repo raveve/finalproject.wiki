@@ -53,3 +53,17 @@ _Adding in my “star” or “paw” rating system and hopefully getting it to 
 **What am I stuck on?**
 
 _MEAN Stack. Worked on it yesterday and hit some snags. After talking to Ryan, he is going to help me get it set up properly on Monday._
+
+###March 16, 2015:
+
+**What did I do yesterday:**
+
+_Started the paw rating system. Set up if/else statements, but not sure how to use them with the data in Angular. Spent a lot of time on research for rating system, still got nowhere. Built the 404 page. Got smooth scroll set up and working on the home page. Added all dependencies and code for Google Maps Angular Directive API, however, it is not working yet, got to that late last night, so didn’t have time to debug or look into why it wasn’t working._
+
+**What am I going to do today?**
+
+_Work with Ryan to get my MEAN stack working and then I will need to configure my code to work with that server and database. Get help with the paw rating system and how that can work with Angular so that I can get it coded properly. Also, debug GMaps Angular Directive API or get help with it. If I can get all of that going today (ha, good one), start working on getting groomers to appear on the Google Map upon creation._
+
+**What am I stuck on?**
+
+_MEAN Stack, Paw Rating system and Google Maps Angular Directive API._
