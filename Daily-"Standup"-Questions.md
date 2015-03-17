@@ -1,69 +1,65 @@
 ###March 12, 2015 (Half Day):
 
 **What did I do yesterday?**
-
 _Basic file set up along with dependencies. Set up branching using a development branch. Gathered (most of the) visuals for project and began basic blocking of elements for all views and devices._
 
 **What am I going to do today?**
-
 _Complete basic blocking of elements for all views and devices. Get full CRUD working on a “dummy” server using Angular. If that goes quicker than planned, go ahead and set up image slider._
 
 **What am I stuck on?**
-
 _Currently not stuck on anything. Blocking is taking longer than planned, but mainly because of nav bar._
 
 ###March 13, 2015:
 
 **What did I do yesterday:**
-
 _Finished basic blocking of elements. Completed full CRUD using an available server (Calvin’s). Successfully merged a branch with development via GIT. Loaded dependencies for slick (photo carousel)._
 
 **What am I going to do today?**
-
 _Complete the slick carousel. Began setting up the MEAN stack and working with Authentication._
 
 **What am I stuck on?**
-
 _The slick carousel is not as simple as I thought. Not really sure about how to implement 3rd party directives yet._
 
 ###March 14, 2015:
 
 **What did I do yesterday:**
-
 _Worked on slick carousel some more, no dice. Calvin couldn’t get it working either. Added search to list view and search from home. This took many hours and lots of help, eventually got it going using a completely different method than originally attempted to use. Took up much more time than planned. Started MEAN stack._
 
 **What am I going to do today?**
-
 _Now that I have the server set up, I am going to work on incorporating my files into the ng-auth-demo files that Calvin provided so that my application will be in a full MEAN stack as well as have authentication available._ 
 	
 **What am I stuck on?**
-
 _I am going to have to figure out a new directive or something else for the portfolio images, but not necessarily stuck on that, it is just taking more time than expected since I now have wasted about 4 hours on the original slick directive._
 
 ###March 15, 2015:
 
 **What did I do yesterday:**
-
 _Incorporated my files into ng-auth-demo for the MEAN stack and authentication use. Got files merged and worked as they were before. Worked on getting deployed to Heroku with no luck.  See third question for more info.  Started researching how to do my “star” rating._
 
 **What am I going to do today?**
-
 _Adding in my “star” or “paw” rating system and hopefully getting it to display and do the math for all views. Next, I’ll either work on a few of the smaller tasks (like sorting, 404 page, and a few others) or jump into the Google Maps API._
 
 **What am I stuck on?**
-
 _MEAN Stack. Worked on it yesterday and hit some snags. After talking to Ryan, he is going to help me get it set up properly on Monday._
 
 ###March 16, 2015:
 
 **What did I do yesterday:**
-
 _Started the paw rating system. Set up if/else statements, but not sure how to use them with the data in Angular. Spent a lot of time on research for rating system, still got nowhere. Built the 404 page. Got smooth scroll set up and working on the home page. Added all dependencies and code for Google Maps Angular Directive API, however, it is not working yet, got to that late last night, so didn’t have time to debug or look into why it wasn’t working._
 
 **What am I going to do today?**
-
 _Work with Ryan to get my MEAN stack working and then I will need to configure my code to work with that server and database. Get help with the paw rating system and how that can work with Angular so that I can get it coded properly. Also, debug GMaps Angular Directive API or get help with it. If I can get all of that going today (ha, good one), start working on getting groomers to appear on the Google Map upon creation._
 
 **What am I stuck on?**
-
 _MEAN Stack, Paw Rating system and Google Maps Angular Directive API._
+
+###March 17, 2015:
+
+**What did I do yesterday:**
+_Got the MEAN stack working with lots of help from Ryan. Have it working locally and pushed up to Heroku. Some minor styling tweaks (in between things). Paw ratings are working alongside reviews and posting properly (paw icons) in review on profile. Completed orderBy on name A-Z and name Z-A. Buttons in place for ordering by paw rating. Installed Underscore.js as a dependency. Started working on function for overall paw rating for each groomer via Underscore per Calvin’s advice._
+
+**What am I going to do today?**
+_Complete overall paw rating for each groomer via Underscore that I set up yesterday and get Google Maps API Directive working with pins and windows._
+
+**What am I stuck on?**
+_Stuck on both things I’m doing today, wasn’t able to figure them out when I started them, so will be giving them some time today and maybe getting some help on them._
