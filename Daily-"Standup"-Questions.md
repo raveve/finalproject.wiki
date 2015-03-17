@@ -11,7 +11,7 @@ _Currently not stuck on anything. Blocking is taking longer than planned, but ma
 
 ###March 13, 2015:
 
-**What did I do yesterday:**
+**What did I do yesterday?**
 _Finished basic blocking of elements. Completed full CRUD using an available server (Calvin’s). Successfully merged a branch with development via GIT. Loaded dependencies for slick (photo carousel)._
 
 **What am I going to do today?**
@@ -22,7 +22,7 @@ _The slick carousel is not as simple as I thought. Not really sure about how to 
 
 ###March 14, 2015:
 
-**What did I do yesterday:**
+**What did I do yesterday?**
 _Worked on slick carousel some more, no dice. Calvin couldn’t get it working either. Added search to list view and search from home. This took many hours and lots of help, eventually got it going using a completely different method than originally attempted to use. Took up much more time than planned. Started MEAN stack._
 
 **What am I going to do today?**
@@ -33,7 +33,7 @@ _I am going to have to figure out a new directive or something else for the port
 
 ###March 15, 2015:
 
-**What did I do yesterday:**
+**What did I do yesterday?**
 _Incorporated my files into ng-auth-demo for the MEAN stack and authentication use. Got files merged and worked as they were before. Worked on getting deployed to Heroku with no luck.  See third question for more info.  Started researching how to do my “star” rating._
 
 **What am I going to do today?**
@@ -44,7 +44,7 @@ _MEAN Stack. Worked on it yesterday and hit some snags. After talking to Ryan, h
 
 ###March 16, 2015:
 
-**What did I do yesterday:**
+**What did I do yesterday?**
 _Started the paw rating system. Set up if/else statements, but not sure how to use them with the data in Angular. Spent a lot of time on research for rating system, still got nowhere. Built the 404 page. Got smooth scroll set up and working on the home page. Added all dependencies and code for Google Maps Angular Directive API, however, it is not working yet, got to that late last night, so didn’t have time to debug or look into why it wasn’t working._
 
 **What am I going to do today?**
@@ -55,7 +55,7 @@ _MEAN Stack, Paw Rating system and Google Maps Angular Directive API._
 
 ###March 17, 2015:
 
-**What did I do yesterday:**
+**What did I do yesterday?**
 _Got the MEAN stack working with lots of help from Ryan. Have it working locally and pushed up to Heroku. Some minor styling tweaks (in between things). Paw ratings are working alongside reviews and posting properly (paw icons) in review on profile. Completed orderBy on name A-Z and name Z-A. Buttons in place for ordering by paw rating. Installed Underscore.js as a dependency. Started working on function for overall paw rating for each groomer via Underscore per Calvin’s advice._
 
 **What am I going to do today?**
