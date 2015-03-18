@@ -63,3 +63,14 @@ _Complete overall paw rating for each groomer via Underscore that I set up yeste
 
 **What am I stuck on?**
 _Stuck on both things I’m doing today, wasn’t able to figure them out when I started them, so will be giving them some time today and maybe getting some help on them._
+
+###March 18, 2015:
+
+**What did I do yesterday?**
+_Worked on overall paw rating. Calvin got it going with the DOM, but it only added two of the review ratings, not all. Spent a few hours getting that working properly. Now returns average, but only on groomer profile page. Brent helped get my Google Coordinates API working and sending to my Array as well as GMaps now working properly and working along with adding in new groomers._
+
+**What am I going to do today?**
+_Going to work on getting the overall rating score into the groomer/profile object so that I can call it on other pages as well as update it with every new review. Set up sorting by paw review on list view. Also, adding the date/time using moment.js to each review. If any additional time, add a button that will open up a new email with the groomer’s portfolio profile URL included to email to others._
+
+**What am I stuck on?**
+_Not necessarily stuck, just have to spend the time to get the overall rating score into the object._
