@@ -74,3 +74,14 @@ _Going to work on getting the overall rating score into the groomer/profile obje
 
 **What am I stuck on?**
 _Not necessarily stuck, just have to spend the time to get the overall rating score into the object._
+
+###March 19, 2015:
+
+**What did I do yesterday?**
+_Added search to the Map view. Overall rating scores functionality now exists for both profile view and list view. Sorting by paw rating works on list view as well. Started working on adding date/time to the reviews. Didn’t get too far on that._
+
+**What am I going to do today?**
+_See if I can complete date/time on reviews. Then either work on emailing portfolios or see if someone can help me with authentication for an administrator._
+
+**What am I stuck on?**
+_Date/time on reviews. Cannot figure it out. I can get the current date/time to show up on all reviews, but cannot figure out how to store the date/time of the review with the review in the array._
