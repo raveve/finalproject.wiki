@@ -106,4 +106,4 @@ _Added in approval from admin in order to have new profiles show up for public v
 _Work on styling!_
 
 **What am I stuck on?**
-_Nothing currently, but spent a lot of time on the nav bar that I thought would be quicker.
+_Nothing currently, but spent a lot of time on the nav bar that I thought would be quicker._
