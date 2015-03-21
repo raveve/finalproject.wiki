@@ -85,3 +85,25 @@ _See if I can complete date/time on reviews. Then either work on emailing portfo
 
 **What am I stuck on?**
 _Date/time on reviews. Cannot figure it out. I can get the current date/time to show up on all reviews, but cannot figure out how to store the date/time of the review with the review in the array._
+
+###March 20, 2015:
+
+**What did I do yesterday(half day)?**
+_Added the date to all reviews and am displaying it alongside the reviews. Added a button to email a link of the groomer’s portfolio via a mailto link and some JS._
+
+**What am I going to do today?**
+_Add in an approval process for adding profiles via an administrator. Add a login process for the administrator and set up that view._
+
+**What am I stuck on?**
+_Nothing currently!_
+
+###March 21, 2015:
+
+**What did I do yesterday?**
+_Added in approval from admin in order to have new profiles show up for public viewing. Added a “login” page for viewing the admin features. Started working on some minor styling details._
+
+**What am I going to do today?**
+_Work on styling!_
+
+**What am I stuck on?**
+_Nothing currently, but spent a lot of time on the nav bar that I thought would be quicker.
