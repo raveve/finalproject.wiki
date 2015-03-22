@@ -107,3 +107,14 @@ _Work on styling!_
 
 **What am I stuck on?**
 _Nothing currently, but spent a lot of time on the nav bar that I thought would be quicker._
+
+###March 22, 2015:
+
+**What did I do yesterday?**
+_Lots and lots of CSS. Styled the nav bar and added the logo to all pages. Styled all of the form inputs and updated the background for all views that don’t have a full image background._
+
+**What am I going to do today?**
+_More CSS and styling!_
+
+**What am I stuck on?**
+_Not enough time._
