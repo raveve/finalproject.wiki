@@ -118,3 +118,14 @@ _More CSS and styling!_
 
 **What am I stuck on?**
 _Not enough time._
+
+###March 23, 2015:
+
+**What did I do yesterday?**
+_Lots and lots of CSS. Styled the review bubbles among many other things._
+
+**What am I going to do today?**
+_More CSS and styling along with getting everything fully responsive._
+
+**What am I stuck on?**
+_Not enough time._
