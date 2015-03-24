@@ -129,3 +129,14 @@ _More CSS and styling along with getting everything fully responsive._
 
 **What am I stuck on?**
 _Not enough time._
+
+###March 24, 2015:
+
+**What did I do yesterday?**
+_Lots and lots of CSS. Made full site responsive minus the navigation bar. Finalized most of the page designs. Styled map windows. Wrote program information for Sally._
+
+**What am I going to do today?**
+_Make navigation bar responsive and visible on all pages. Write the about section. Modal for after submission of profiles with info for groomer. And if time, work on changing the paw rating in the reviews so that it isn’t in a drop-down._
+
+**What am I stuck on?**
+_Getting the paws to show using an ng-repeat on the map windows._
