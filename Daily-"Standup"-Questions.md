@@ -140,3 +140,14 @@ _Make navigation bar responsive and visible on all pages. Write the about sectio
 
 **What am I stuck on?**
 _Getting the paws to show using an ng-repeat on the map windows._
+
+###March 25, 2015:
+
+**What did I do yesterday?**
+_Changed the entire site color theme along with the full screen images. Pushed to Heroku and added in all of the demo profiles and images for each._
+
+**What am I going to do today?**
+_Add in portfolio images. Make nav bar fully responsive. Change dates on reviews in Heroku. Place paw on browser tab._
+
+**What am I stuck on?**
+_Getting the paws to show using an ng-repeat on the map windows._
